@@ -1,5 +1,5 @@
 """Hello ITF"""
 def main():
-    print("Hello World!")
+    print("Hello Ohm!")
     print("I love CTF!")
 main()
